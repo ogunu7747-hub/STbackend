@@ -1,6 +1,7 @@
 node_modules/
 dist/
-.env
+.env.*.local
+*.env.local
 *.log
 coverage/
 /uploads/
@@ -10,3 +11,4 @@ coverage/
 .claude/
 issue.md
 skills-lock.json
+config.bat
